@@ -1,0 +1,34 @@
+name: emulator-test
+on:
+  push:
+    paths: ['test/KinoNedelya.apk', 'test/run.sh']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          arch: x86_64
+          profile: tv_1080p
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash test/run.sh
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "kino-bot"; git config user.email "kino-bot@users.noreply.github.com"
+          git add -f test/out || true
+          git commit -m "emulator results" || exit 0
+          git pull --rebase -q; git push
