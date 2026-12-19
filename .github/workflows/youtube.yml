@@ -4,7 +4,7 @@ on:
     - cron: '17 */4 * * *'
   workflow_dispatch:
   push:
-    paths: ['scripts/youtube.py', 'scripts/trailers.py', 'data.json']
+    paths: ['scripts/youtube.py', 'scripts/trailers.py', 'data.json', 'uk.json']
 permissions:
   contents: write
 jobs:

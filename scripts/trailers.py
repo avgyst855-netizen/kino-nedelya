@@ -7,14 +7,18 @@ if os.path.exists("trailers.json"):
     try: old=json.load(open("trailers.json",encoding="utf-8"))
     except Exception: old={}
 out={};log=[]
-for sec in d.get("S",[]):
+secs=list(d.get("S",[]))
+if os.path.exists("uk.json"):
+    try: secs.append({"id":"uk","items":json.load(open("uk.json",encoding="utf-8")).get("items",[])})
+    except Exception: pass
+for sec in secs:
     if sec.get("id")=="news": continue
     for it in sec.get("items",[]):
         t=it.get("t");o=it.get("o") or t
         if not t: continue
         if t in old and old[t]: out[t]=old[t]; continue
         y=re.search(r"\d{4}",str(it.get("y","")))
-        kind="series" if sec.get("id")=="s" else ("documentary" if sec.get("id")=="d" else "")
+        kind="series" if (sec.get("id")=="s" or it.get("k")=="s") else ("documentary" if sec.get("id")=="d" else "")
         q=f'{o} {y.group(0) if y else ""} official trailer {kind}'.strip()
         try:
             html=get("https://www.youtube.com/results?search_query="+urllib.parse.quote(q))
