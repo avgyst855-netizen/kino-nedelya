@@ -1,2 +1,2 @@
-  mCurrentFocus=Window{364e3a0 u0 kz.dima.kino/kz.dima.kino.MainActivity}
-  mFocusedApp=ActivityRecord{124c566 u0 kz.dima.kino/.MainActivity t9}
+  mCurrentFocus=Window{f23dd97 u0 kz.dima.kino/kz.dima.kino.MainActivity}
+  mFocusedApp=ActivityRecord{497c93e u0 kz.dima.kino/.MainActivity t9}
