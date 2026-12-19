@@ -1,178 +1,166 @@
-12-19 20:56:39.329   287   287 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-19 20:56:39.380   287   287 I AndroidRuntime: Using default boot image
-12-19 20:56:39.380   287   287 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:56:39.496   289   289 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-19 20:56:39.548   289   289 I AndroidRuntime: Using default boot image
-12-19 20:56:39.548   289   289 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:56:47.819   843   843 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-19 20:56:47.834   852   852 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-19 20:56:53.315  1525  1525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:56:53.585  1525  1525 I AndroidRuntime: Using default boot image
-12-19 20:56:53.585  1525  1525 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:56:55.219  1525  1525 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:56:55.328  1525  1525 D AndroidRuntime: Shutting down VM
-12-19 20:57:00.076   495   554 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~3D-mfAVddZBbNRvFtyEhYQ==/kz.dima.kino-jiARCM_eijdtZkRxv6j-Ow==/base.apk pkg=kz.dima.kino isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~3D-mfAVddZBbNRvFtyEhYQ==/kz.dima.kino-jiARCM_eijdtZkRxv6j-Ow==/oat classLoaderContext=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]}
-12-19 20:57:00.121   426   577 V installd: DexInv: --- BEGIN '/data/app/~~3D-mfAVddZBbNRvFtyEhYQ==/kz.dima.kino-jiARCM_eijdtZkRxv6j-Ow==/base.apk' ---
-12-19 20:57:02.252  2263  2263 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~3D-mfAVddZBbNRvFtyEhYQ==/kz.dima.kino-jiARCM_eijdtZkRxv6j-Ow== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
-12-19 20:57:04.409   495   537 I ActivityManager: Start proc 2755:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
-12-19 20:57:04.808  2263  2785 W dex2oat32: Verification of void kz.dima.kino.MainActivity.openExternal(java.lang.String) took 134.198ms (1989.59 bytecodes/s) (3768B approximate peak alloc)
-12-19 20:57:04.878  2263  2263 W dex2oat32: Verification of void kz.dima.kino.MainActivity$2.onShowCustomView(android.view.View, android.webkit.WebChromeClient$CustomViewCallback) took 208.137ms (182.57 bytecodes/s) (1408B approximate peak alloc)
-12-19 20:57:05.111   426   577 V installd: DexInv: --- END '/data/app/~~3D-mfAVddZBbNRvFtyEhYQ==/kz.dima.kino-jiARCM_eijdtZkRxv6j-Ow==/base.apk' (success) ---
-12-19 20:57:05.142   495   554 V BackupManagerService: [UserID:0] restoreAtInstall pkg=kz.dima.kino token=1 restoreSet=0
-12-19 20:57:05.553  1876  1876 I MediaProvider: Invalidating LocalCallingIdentity cache for package kz.dima.kino. Reason: package android.intent.action.PACKAGE_ADDED
-12-19 20:57:05.555  1651  1651 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) }
-12-19 20:57:05.577   694   694 D AvrcpMediaPlayerList: Name of package changed: kz.dima.kino
-12-19 20:57:05.618   495  1888 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=kz.dima.kino/.MainActivity} from uid 2000
-12-19 20:57:05.732   495   537 I ActivityManager: Start proc 2841:kz.dima.kino/u0a167 for pre-top-activity {kz.dima.kino/kz.dima.kino.MainActivity}
-12-19 20:57:05.752  2841  2841 W kz.dima.kino: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 20:57:05.788  2841  2841 I kz.dima.kino: The ClassLoaderContext is a special shared library.
-12-19 20:57:05.846  2841  2841 I kz.dima.kino: The ClassLoaderContext is a special shared library.
-12-19 20:57:05.855  2841  2841 I kz.dima.kino: The ClassLoaderContext is a special shared library.
-12-19 20:57:06.051  2841  2841 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/kz.dima.kino/cache/WebView/Crashpad: No such file or directory (2)
-12-19 20:57:06.097  2841  2841 I TetheringManager: registerTetheringEventCallback:kz.dima.kino
-12-19 20:57:06.131  2841  2885 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
-12-19 20:57:06.375   495   537 I ActivityManager: Start proc 2902:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {kz.dima.kino/org.chromium.content.app.SandboxedProcessService0:0}
-12-19 20:57:06.788  1144  2285 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-19 20:57:06.794  1144  2285 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-19 20:57:06.993  1413  2550 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-19 20:57:06.994  1413  2557 I FontsPackageChangeOp: Package kz.dima.kino has no metadata
-12-19 20:57:07.099  1413  2550 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://aEEXaZbBDnbuBN4XqiCnwR4jfXJx4L7vkVqWh3WUgF-ZKablh5iPZW0LTPNddalnfk8JE8pZFbI8Ukvh7Yy7Ew==@kz.dima.kino/ was not found. Marking affiliation data as stale...
-12-19 20:57:08.059  2841  2856 I kz.dima.kino: Background young concurrent copying GC freed 29877(1680KB) AllocSpace objects, 6(184KB) LOS objects, 91% free, 2316KB/26MB, paused 29us total 305.733ms
-12-19 20:57:11.895  1413  1413 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 20:57:13.132  1144  2073 I anhw    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 20:57:14.197   495   535 D ArtManagerInternalImpl: /data/misc/iorapd/kz.dima.kino/18/kz.dima.kino.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
-12-19 20:57:14.227   495  2317 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
-12-19 20:57:14.227   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-19 20:57:14.227   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
-12-19 20:57:14.228   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-19 20:57:14.230   495   535 I ActivityTaskManager: Displayed kz.dima.kino/.MainActivity: +974ms
-12-19 20:57:14.230   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
-12-19 20:57:16.062   495  1257 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-19 20:57:23.577   427  2839 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/kz.dima.kino/18/kz.dima.kino.MainActivity/raw_traces/1797713840190696581.perfetto_trace.pb
-12-19 20:57:25.799  1413  1413 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 20:57:37.379   495   537 I ActivityManager: Start proc 4596:com.android.chrome/u0a132 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
-12-19 20:57:38.021  4596  4614 W .android.chrom: Long monitor contention with owner CrAsyncTask #1 (4618) at boolean hj.g(java.lang.String)(chromium-TrichromeChromeGoogle.aab-stable-410410686:13) waiters=0 in boolean hj.g(java.lang.String) for 447ms
-12-19 20:57:38.554  1413  1413 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 20:57:52.074  5800  5800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:57:52.083  5800  5800 I AndroidRuntime: Using default boot image
-12-19 20:57:52.083  5800  5800 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:57:52.330  5800  5800 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:57:52.356  5800  5800 D AndroidRuntime: Shutting down VM
-12-19 20:57:59.455  5840  5840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:57:59.457  5840  5840 I AndroidRuntime: Using default boot image
-12-19 20:57:59.457  5840  5840 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:57:59.518  5840  5840 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:57:59.522  5840  5840 D AndroidRuntime: Shutting down VM
-12-19 20:57:59.979  5855  5855 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:57:59.981  5855  5855 I AndroidRuntime: Using default boot image
-12-19 20:57:59.981  5855  5855 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:00.059  5855  5855 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:00.072  5855  5855 D AndroidRuntime: Shutting down VM
-12-19 20:58:03.673  5874  5874 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:03.674  5874  5874 I AndroidRuntime: Using default boot image
-12-19 20:58:03.674  5874  5874 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:03.727  5874  5874 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:03.730  5874  5874 D AndroidRuntime: Shutting down VM
-12-19 20:58:04.191  5887  5887 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:04.203  5887  5887 I AndroidRuntime: Using default boot image
-12-19 20:58:04.203  5887  5887 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:04.256  5887  5887 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:04.259  5887  5887 D AndroidRuntime: Shutting down VM
-12-19 20:58:09.041  5927  5927 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:09.042  5927  5927 I AndroidRuntime: Using default boot image
-12-19 20:58:09.043  5927  5927 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:09.118  5927  5927 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:09.122  5927  5927 D AndroidRuntime: Shutting down VM
-12-19 20:58:09.593  5940  5940 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:09.604  5940  5940 I AndroidRuntime: Using default boot image
-12-19 20:58:09.604  5940  5940 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:09.655  5940  5940 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:09.659  5940  5940 D AndroidRuntime: Shutting down VM
-12-19 20:58:10.128  5953  5953 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:10.129  5953  5953 I AndroidRuntime: Using default boot image
-12-19 20:58:10.129  5953  5953 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:10.181  5953  5953 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:10.184  5953  5953 D AndroidRuntime: Shutting down VM
-12-19 20:58:10.645  5966  5966 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:10.657  5966  5966 I AndroidRuntime: Using default boot image
-12-19 20:58:10.657  5966  5966 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:10.711  5966  5966 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:10.714  5966  5966 D AndroidRuntime: Shutting down VM
-12-19 20:58:11.175  5979  5979 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:11.176  5979  5979 I AndroidRuntime: Using default boot image
-12-19 20:58:11.176  5979  5979 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:11.229  5979  5979 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:11.235  5979  5979 D AndroidRuntime: Shutting down VM
-12-19 20:58:18.148  5996  5996 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:18.150  5996  5996 I AndroidRuntime: Using default boot image
-12-19 20:58:18.150  5996  5996 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:18.207  5996  5996 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:18.213  5996  5996 D AndroidRuntime: Shutting down VM
-12-19 20:58:18.671  6009  6009 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:18.673  6009  6009 I AndroidRuntime: Using default boot image
-12-19 20:58:18.689  6009  6009 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:18.743  6009  6009 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:18.747  6009  6009 D AndroidRuntime: Shutting down VM
-12-19 20:58:22.474  6027  6027 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:22.476  6027  6027 I AndroidRuntime: Using default boot image
-12-19 20:58:22.476  6027  6027 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:22.529  6027  6027 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:22.533  6027  6027 D AndroidRuntime: Shutting down VM
-12-19 20:58:23.251  2841  2841 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'clipboard-write'.", source: https://www.youtube.com/s/player/32ecd6ef/www-widgetapi.vflset/www-widgetapi.js (148)
-12-19 20:58:23.251  2841  2841 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'picture-in-picture'.", source: https://www.youtube.com/s/player/32ecd6ef/www-widgetapi.vflset/www-widgetapi.js (148)
-12-19 20:58:23.251  2841  2841 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/32ecd6ef/www-widgetapi.vflset/www-widgetapi.js (148)
-12-19 20:58:24.723  2841  2841 I chromium: [INFO:CONSOLE(0)] "[Report Only] Refused to load the image 'android-webview-video-poster:default_video_poster/2822482216788962302' because it violates the following Content Security Policy directive: "img-src https://youtube.com https://*.youtube.com https://youtu.be https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://*.ytimg.com https://*.ggpht.com https://gstatic.com https://*.gstatic.com https://lh3.google.com https://lh4.google.com https://lh5.google.com https://lh6.google.com https://lh7-eu.google.com https://lh7-qw.google.com https://lh7-rt.google.com https://lh7-us.google.com https://lh3.googleusercontent.com https://lh4.googleusercontent.com https://lh5.googleusercontent.com https://lh6.googleusercontent.com https://lh7-eu.googleusercontent.com https://lh7-qw.googleusercontent.com https://lh7-rt.googleusercontent.com https://lh7-us.googleusercontent.com https://play-lh.googleusercontent.com https://yt3.googleusercontent.com https://yt4.googleusercontent.com https://*.playables.usercontent.goog https://*.allownetworkplayables.usercontent.goog https://*.h5games.usercontent.goog https://donate.static.usercontent.goog https://www.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://*.2mdn.net https://*.googlevideo.com https://www.googletagmanager.com https://video.google.com https://youtube.googleapis.com https://inputtools.google.com https://translate.google.com https://translate.googleapis.com https://clients1.google.com https://accounts.google.com blob: https://www.google.ad https://www.google.ae https://www.google.al https://www.google.am https://www.google.as https://www.google.at https://www.google.az https://www.google.ba https://www.google.be https://www.google.bf https://www.google.bg https://www.google.bi https://www.google.bj https://www.google.bs https://www.google.bt https://www.google.by https://www.google.ca https://www.google.cd https://www.google.cf https://www.google.cg https://www.google.ch https://www.google.ci https://www.google.cl https://www.google.cm https://www.google.cn https://www.google.co.ao https://www.google.co.bw https://www.google.co.ck https://www.google.co.cr https://www.google.co.id https://www.google.co.il https://www.google.co.im https://www.google.co.in https://www.google.co.je https://www.google.co.jp https://www.google.co.ke https://www.google.co.kr https://www.google.co.ls https://www.google.co.ma https://www.google.co.mz https://www.google.co.nz https://www.google.co.th https://www.google.co.tz https://www.google.co.ug https://www.google.co.uk https://www.google.co.uz https://www.google.co.ve https://www.google.co.vi https://www.google.co.za https://www.google.co.zm https://www.google.co.zw https://www.google.com https://www.google.com.af https://www.google.com.ag https://www.google.com.ai https://www.google.com.ar https://www.google.com.au https://www.google.com.bd https://www.google.com.bh https://www.google.com.bn https://www.google.com.bo https://www.google.com.br https://www.google.com.bz https://www.google.com.cn https://www.google.com.co https://www.google.com.cu https://www.google.com.cy https://www.google.com.do https://www.google.com.ec https://www.google.com.eg https://www.google.com.et https://www.google.com.fj https://www.google.com.gh https://www.google.com.gi https://www.google.com.gt https://www.google.com.hk https://www.google.com.jm https://www.google.com.kh https://www.google.com.kw https://www.google.com.lb https://www.google.com.ly https://www.google.com.mm https://www.google.com.mt https://www.google.com.mx https://www.google.com.my https://www.google.com.na https://www.google.com.ng https://www.google.com.ni https://www.google.com.np https://www.google.com.om https://www.google.com.pa https://www.google.com.pe https://www.google.com.pg https://www.google.com.ph https://www.google.com.pk https://www.google.com.pr https://www.google.com.py https://www.google.com.qa https://www.google.com.sa https://www
-12-19 20:58:24.723  2841  2841 I chromium: ", source: https://www.youtube.com/embed/MyHwUZtAgFo?autoplay=1&rel=0&playsinline=1&modestbranding=1&fs=0&origin=https%3A%2F%2Fkino-nedelya.app&enablejsapi=1&widgetid=1&forigin=https%3A%2F%2Fkino-nedelya.app%2F&aoriginsup=1&vf=6 (0)
-12-19 20:58:25.020  2841  2841 I chromium: [INFO:CONSOLE(0)] "A cookie associated with a cross-site resource at http://www.youtube.com/ was set without the `SameSite` attribute. A future release of Chrome will only deliver cookies with cross-site requests if they are set with `SameSite=None` and `Secure`. You can review cookies in developer tools under Application>Storage>Cookies and see more details at https://www.chromestatus.com/feature/5088147346030592 and https://www.chromestatus.com/feature/5633521622188032.", source: https://kino-nedelya.app/ (0)
-12-19 20:58:25.591  2841  2841 I chromium: [INFO:CONSOLE(0)] "A cookie associated with a cross-site resource at https://youtube.com/ was set without the `SameSite` attribute. A future release of Chrome will only deliver cookies with cross-site requests if they are set with `SameSite=None` and `Secure`. You can review cookies in developer tools under Application>Storage>Cookies and see more details at https://www.chromestatus.com/feature/5088147346030592 and https://www.chromestatus.com/feature/5633521622188032.", source: https://kino-nedelya.app/ (0)
-12-19 20:58:26.005  2841  2841 I chromium: [INFO:CONSOLE(0)] "ResizeObserver loop limit exceeded", source: https://www.youtube.com/embed/MyHwUZtAgFo?autoplay=1&rel=0&playsinline=1&modestbranding=1&fs=0&origin=https%3A%2F%2Fkino-nedelya.app&enablejsapi=1&widgetid=1&forigin=https%3A%2F%2Fkino-nedelya.app%2F&aoriginsup=1&vf=6 (0)
-12-19 20:58:26.916  2841  2841 E chromium: [ERROR:web_contents_delegate.cc(218)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
-12-19 20:58:26.916  2841  2841 E chromium: [ERROR:web_contents_delegate.cc(218)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
-12-19 20:58:48.242  6263  6263 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:48.243  6263  6263 I AndroidRuntime: Using default boot image
-12-19 20:58:48.243  6263  6263 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:48.296  6263  6263 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:48.308  6263  6263 D AndroidRuntime: Shutting down VM
-12-19 20:58:50.224   495  1679 I ActivityTaskManager: START u0 {cmp=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity (has extras)} from uid 10132
-12-19 20:58:50.316  6301  6332 I cr_Linker: Using linker: org.chromium.base.library_loader.ModernLinker
-12-19 20:58:51.224   495   535 I ActivityTaskManager: Displayed com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity: +1s22ms
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at s7.<init>(chromium-TrichromeChromeGoogle.aab-stable-410410686:3)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at t7.<init>(chromium-TrichromeChromeGoogle.aab-stable-410410686:1)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at q7.<clinit>(chromium-TrichromeChromeGoogle.aab-stable-410410686:1)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at F4.h(chromium-TrichromeChromeGoogle.aab-stable-410410686:12)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at I3.f(chromium-TrichromeChromeGoogle.aab-stable-410410686:15)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at I3.d(chromium-TrichromeChromeGoogle.aab-stable-410410686:29)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at J3.<init>(chromium-TrichromeChromeGoogle.aab-stable-410410686:5)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at p1.onCreateView(chromium-TrichromeChromeGoogle.aab-stable-410410686:52)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at org.chromium.chrome.browser.firstrun.ToSAndUMAFirstRunFragment.n0(chromium-TrichromeChromeGoogle.aab-stable-410410686:1)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at n9.I0(chromium-TrichromeChromeGoogle.aab-stable-410410686:6)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at N9.j0(chromium-TrichromeChromeGoogle.aab-stable-410410686:94)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at N9.h0(chromium-TrichromeChromeGoogle.aab-stable-410410686:6)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at N9.i0(chromium-TrichromeChromeGoogle.aab-stable-410410686:8)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at e9.k(chromium-TrichromeChromeGoogle.aab-stable-410410686:36)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at N9.X(chromium-TrichromeChromeGoogle.aab-stable-410410686:50)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at N9.o0(chromium-TrichromeChromeGoogle.aab-stable-410410686:10)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at e9.c(chromium-TrichromeChromeGoogle.aab-stable-410410686:8)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at S9.e(chromium-TrichromeChromeGoogle.aab-stable-410410686:2)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at androidx.viewpager.widget.ViewPager.t(chromium-TrichromeChromeGoogle.aab-stable-410410686:94)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at androidx.viewpager.widget.ViewPager.y(chromium-TrichromeChromeGoogle.aab-stable-410410686:38)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at La1.c(chromium-TrichromeChromeGoogle.aab-stable-410410686:30)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at Qa1.a(chromium-TrichromeChromeGoogle.aab-stable-410410686:15)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at VH1.onResult(chromium-TrichromeChromeGoogle.aab-stable-410410686:3)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at hD0.onResult(chromium-TrichromeChromeGoogle.aab-stable-410410686:2)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at xw2.run(chromium-TrichromeChromeGoogle.aab-stable-410410686:1)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at Aw2.k(chromium-TrichromeChromeGoogle.aab-stable-410410686:5)
-12-19 20:58:51.343  6301  6301 E TypefaceCompatApi26Impl: 	at Hn0.run(chromium-TrichromeChromeGoogle.aab-stable-410410686:3)
-12-19 20:58:51.987   495   537 I ActivityManager: Start proc 6369:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai0 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:0}
-12-19 20:58:52.104  6301  6301 E cr_ResourceBundle: 	at org.chromium.ui.base.ResourceBundle.getLocalePakResourcePath(chromium-TrichromeChromeGoogle.aab-stable-410410686:10)
-12-19 20:58:52.104  6301  6301 E cr_ResourceBundle: 	at org.chromium.content.browser.BrowserStartupControllerImpl.b(chromium-TrichromeChromeGoogle.aab-stable-410410686:2)
-12-19 20:58:52.104  6301  6301 E cr_ResourceBundle: 	at Vx2.run(chromium-TrichromeChromeGoogle.aab-stable-410410686:6)
-12-19 20:58:52.104  6301  6301 E cr_ResourceBundle: 	at Yx2.run(chromium-TrichromeChromeGoogle.aab-stable-410410686:8)
-12-19 20:58:52.104  6301  6301 E cr_ResourceBundle: 	at go0.g(chromium-TrichromeChromeGoogle.aab-stable-410410686:11)
-12-19 20:58:52.170   495   537 I ActivityManager: Start proc 6400:com.android.chrome:privileged_process0/u0a132 for service {com.android.chrome/org.chromium.content.app.PrivilegedProcessService0}
-12-19 20:58:52.228  6400  6419 I cr_Linker: Using linker: org.chromium.base.library_loader.ModernLinker
-12-19 20:58:52.796  6432  6432 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:58:52.797  6432  6432 I AndroidRuntime: Using default boot image
-12-19 20:58:52.797  6432  6432 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:58:52.856  6432  6432 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:58:52.948  6432  6432 D AndroidRuntime: Shutting down VM
+12-19 21:02:55.214   284   284 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-19 21:02:55.408   284   284 I AndroidRuntime: Using default boot image
+12-19 21:02:55.408   284   284 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:02:55.527   285   285 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-19 21:02:55.562   285   285 I AndroidRuntime: Using default boot image
+12-19 21:02:55.562   285   285 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:03:01.339   835   835 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-19 21:03:01.357   852   852 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-19 21:03:06.529  1502  1502 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:03:06.650  1502  1502 I AndroidRuntime: Using default boot image
+12-19 21:03:06.650  1502  1502 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:03:07.402  1502  1502 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:03:08.320  1502  1502 D AndroidRuntime: Shutting down VM
+12-19 21:03:12.764   495   537 I ActivityManager: Start proc 2817:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-19 21:03:15.054  1348  1348 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 21:03:15.347  1348  1348 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 21:03:15.670  1148  2260 I anhw    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-19 21:03:16.274   495   553 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~ZLJpiNHCaACwJN5sihDmEg==/kz.dima.kino-LMhZXdku-reNu0MYebn2YQ==/base.apk pkg=kz.dima.kino isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~ZLJpiNHCaACwJN5sihDmEg==/kz.dima.kino-LMhZXdku-reNu0MYebn2YQ==/oat classLoaderContext=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]}
+12-19 21:03:16.277   426   426 V installd: DexInv: --- BEGIN '/data/app/~~ZLJpiNHCaACwJN5sihDmEg==/kz.dima.kino-LMhZXdku-reNu0MYebn2YQ==/base.apk' ---
+12-19 21:03:17.018  3209  3209 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~ZLJpiNHCaACwJN5sihDmEg==/kz.dima.kino-LMhZXdku-reNu0MYebn2YQ== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-19 21:03:17.933   426   426 V installd: DexInv: --- END '/data/app/~~ZLJpiNHCaACwJN5sihDmEg==/kz.dima.kino-LMhZXdku-reNu0MYebn2YQ==/base.apk' (success) ---
+12-19 21:03:17.975   495   553 V BackupManagerService: [UserID:0] restoreAtInstall pkg=kz.dima.kino token=1 restoreSet=0
+12-19 21:03:18.130  1509  1509 I MediaProvider: Invalidating LocalCallingIdentity cache for package kz.dima.kino. Reason: package android.intent.action.PACKAGE_ADDED
+12-19 21:03:18.131  1570  1570 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) }
+12-19 21:03:18.131   690   690 D AvrcpMediaPlayerList: Name of package changed: kz.dima.kino
+12-19 21:03:18.152   495   567 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=kz.dima.kino/.MainActivity} from uid 2000
+12-19 21:03:18.328   495   537 I ActivityManager: Start proc 3393:kz.dima.kino/u0a167 for pre-top-activity {kz.dima.kino/kz.dima.kino.MainActivity}
+12-19 21:03:18.419  3393  3393 W kz.dima.kino: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 21:03:18.537  3393  3393 I kz.dima.kino: The ClassLoaderContext is a special shared library.
+12-19 21:03:18.567  1148  2081 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-19 21:03:18.567  1148  2097 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-19 21:03:18.768  3393  3393 I kz.dima.kino: The ClassLoaderContext is a special shared library.
+12-19 21:03:18.771  3393  3393 I kz.dima.kino: The ClassLoaderContext is a special shared library.
+12-19 21:03:18.869  1348  2241 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-19 21:03:18.870  1348  1414 I FontsPackageChangeOp: Package kz.dima.kino has no metadata
+12-19 21:03:18.903  1348  2241 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://aEEXaZbBDnbuBN4XqiCnwR4jfXJx4L7vkVqWh3WUgF-ZKablh5iPZW0LTPNddalnfk8JE8pZFbI8Ukvh7Yy7Ew==@kz.dima.kino/ was not found. Marking affiliation data as stale...
+12-19 21:03:18.953  3393  3393 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/kz.dima.kino/cache/WebView/Crashpad: No such file or directory (2)
+12-19 21:03:18.967   495   537 I ActivityManager: Start proc 3481:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {kz.dima.kino/org.chromium.content.app.SandboxedProcessService0:0}
+12-19 21:03:18.968  3393  3393 I TetheringManager: registerTetheringEventCallback:kz.dima.kino
+12-19 21:03:18.987  3393  3499 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
+12-19 21:03:20.597  3393  3421 I kz.dima.kino: Background young concurrent copying GC freed 43006(2191KB) AllocSpace objects, 6(184KB) LOS objects, 90% free, 2479KB/26MB, paused 111us total 178.295ms
+12-19 21:03:22.290   495   535 D ArtManagerInternalImpl: /data/misc/iorapd/kz.dima.kino/19/kz.dima.kino.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-19 21:03:22.402   495   535 I ActivityTaskManager: Displayed kz.dima.kino/.MainActivity: +1s200ms
+12-19 21:03:33.935   495   537 I ActivityManager: Start proc 4525:com.android.chrome/u0a131 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-19 21:03:34.571  1348  1348 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 21:03:36.065   495  1564 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-19 21:03:36.066   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-19 21:03:36.066   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-19 21:03:36.066   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-19 21:03:36.066   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-19 21:03:36.066   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-19 21:03:59.426  5585  5585 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:03:59.433  5585  5585 I AndroidRuntime: Using default boot image
+12-19 21:03:59.433  5585  5585 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:03:59.537  5585  5585 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:03:59.549  5585  5585 D AndroidRuntime: Shutting down VM
+12-19 21:04:02.878  5636  5636 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:02.879  5636  5636 I AndroidRuntime: Using default boot image
+12-19 21:04:02.879  5636  5636 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:02.927  5636  5636 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:02.931  5636  5636 D AndroidRuntime: Shutting down VM
+12-19 21:04:03.374  5649  5649 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:03.375  5649  5649 I AndroidRuntime: Using default boot image
+12-19 21:04:03.375  5649  5649 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:03.413  5649  5649 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:03.415  5649  5649 D AndroidRuntime: Shutting down VM
+12-19 21:04:03.861  5663  5663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:03.864  5663  5663 I AndroidRuntime: Using default boot image
+12-19 21:04:03.864  5663  5663 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:03.906  5663  5663 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:03.908  5663  5663 D AndroidRuntime: Shutting down VM
+12-19 21:04:04.354  5677  5677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:04.355  5677  5677 I AndroidRuntime: Using default boot image
+12-19 21:04:04.355  5677  5677 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:04.394  5677  5677 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:04.397  5677  5677 D AndroidRuntime: Shutting down VM
+12-19 21:04:04.881  5706  5706 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:04.882  5706  5706 I AndroidRuntime: Using default boot image
+12-19 21:04:04.882  5706  5706 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:04.930  5706  5706 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:04.933  5706  5706 D AndroidRuntime: Shutting down VM
+12-19 21:04:11.742  5724  5724 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:11.743  5724  5724 I AndroidRuntime: Using default boot image
+12-19 21:04:11.744  5724  5724 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:11.788  5724  5724 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:11.797  5724  5724 D AndroidRuntime: Shutting down VM
+12-19 21:04:12.292  5737  5737 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:12.301  5737  5737 I AndroidRuntime: Using default boot image
+12-19 21:04:12.304  5737  5737 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:12.354  5737  5737 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:12.358  5737  5737 D AndroidRuntime: Shutting down VM
+12-19 21:04:12.359  5737  5748 I AndroidRuntime: NOTE: attach of thread 'Binder:5737_1' failed
+12-19 21:04:16.017  5753  5753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:16.019  5753  5753 I AndroidRuntime: Using default boot image
+12-19 21:04:16.019  5753  5753 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:16.060  5753  5753 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:16.062  5753  5753 D AndroidRuntime: Shutting down VM
+12-19 21:04:16.064  5753  5765 I AndroidRuntime: NOTE: attach of thread 'Binder:5753_2' failed
+12-19 21:04:16.747  3393  3393 I chromium: [INFO:CONSOLE(1)] "The key "" is not recognized and ignored.", source: https://m.youtube.com/watch?v=MyHwUZtAgFo (1)
+12-19 21:04:18.141  3393  3393 I chromium: [INFO:CONSOLE(0)] "[Report Only] Refused to load the image 'android-webview-video-poster:default_video_poster/-1982140607496386212' because it violates the following Content Security Policy directive: "img-src https://youtube.com https://*.youtube.com https://youtu.be https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://*.ytimg.com https://*.ggpht.com https://gstatic.com https://*.gstatic.com https://lh3.google.com https://lh4.google.com https://lh5.google.com https://lh6.google.com https://lh7-eu.google.com https://lh7-qw.google.com https://lh7-rt.google.com https://lh7-us.google.com https://lh3.googleusercontent.com https://lh4.googleusercontent.com https://lh5.googleusercontent.com https://lh6.googleusercontent.com https://lh7-eu.googleusercontent.com https://lh7-qw.googleusercontent.com https://lh7-rt.googleusercontent.com https://lh7-us.googleusercontent.com https://play-lh.googleusercontent.com https://yt3.googleusercontent.com https://yt4.googleusercontent.com https://*.playables.usercontent.goog https://*.allownetworkplayables.usercontent.goog https://*.h5games.usercontent.goog https://donate.static.usercontent.goog https://www.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://*.2mdn.net https://*.googlevideo.com https://www.googletagmanager.com https://video.google.com https://youtube.googleapis.com https://inputtools.google.com https://translate.google.com https://translate.googleapis.com https://clients1.google.com https://accounts.google.com blob: https://www.google.ad https://www.google.ae https://www.google.al https://www.google.am https://www.google.as https://www.google.at https://www.google.az https://www.google.ba https://www.google.be https://www.google.bf https://www.google.bg https://www.google.bi https://www.google.bj https://www.google.bs https://www.google.bt https://www.google.by https://www.google.ca https://www.google.cd https://www.google.cf https://www.google.cg https://www.google.ch https://www.google.ci https://www.google.cl https://www.google.cm https://www.google.cn https://www.google.co.ao https://www.google.co.bw https://www.google.co.ck https://www.google.co.cr https://www.google.co.id https://www.google.co.il https://www.google.co.im https://www.google.co.in https://www.google.co.je https://www.google.co.jp https://www.google.co.ke https://www.google.co.kr https://www.google.co.ls https://www.google.co.ma https://www.google.co.mz https://www.google.co.nz https://www.google.co.th https://www.google.co.tz https://www.google.co.ug https://www.google.co.uk https://www.google.co.uz https://www.google.co.ve https://www.google.co.vi https://www.google.co.za https://www.google.co.zm https://www.google.co.zw https://www.google.com https://www.google.com.af https://www.google.com.ag https://www.google.com.ai https://www.google.com.ar https://www.google.com.au https://www.google.com.bd https://www.google.com.bh https://www.google.com.bn https://www.google.com.bo https://www.google.com.br https://www.google.com.bz https://www.google.com.cn https://www.google.com.co https://www.google.com.cu https://www.google.com.cy https://www.google.com.do https://www.google.com.ec https://www.google.com.eg https://www.google.com.et https://www.google.com.fj https://www.google.com.gh https://www.google.com.gi https://www.google.com.gt https://www.google.com.hk https://www.google.com.jm https://www.google.com.kh https://www.google.com.kw https://www.google.com.lb https://www.google.com.ly https://www.google.com.mm https://www.google.com.mt https://www.google.com.mx https://www.google.com.my https://www.google.com.na https://www.google.com.ng https://www.google.com.ni https://www.google.com.np https://www.google.com.om https://www.google.com.pa https://www.google.com.pe https://www.google.com.pg https://www.google.com.ph https://www.google.com.pk https://www.google.com.pr https://www.google.com.py https://www.google.com.qa https://www.google.com.sa https://ww
+12-19 21:04:18.141  3393  3393 I chromium: ", source: https://m.youtube.com/watch?v=MyHwUZtAgFo (0)
+12-19 21:04:19.974  3393  3393 E chromium: [ERROR:web_contents_delegate.cc(218)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+12-19 21:04:19.974  3393  3393 E chromium: [ERROR:web_contents_delegate.cc(218)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+12-19 21:04:19.974  3393  3393 I chromium: [INFO:CONSOLE(6558)] "[Report Only] Refused to load the image 'android-webview-video-poster:default_video_poster/-1982140607496386212' because it violates the following Content Security Policy directive: "img-src https://youtube.com https://*.youtube.com https://youtu.be https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://*.ytimg.com https://*.ggpht.com https://gstatic.com https://*.gstatic.com https://lh3.google.com https://lh4.google.com https://lh5.google.com https://lh6.google.com https://lh7-eu.google.com https://lh7-qw.google.com https://lh7-rt.google.com https://lh7-us.google.com https://lh3.googleusercontent.com https://lh4.googleusercontent.com https://lh5.googleusercontent.com https://lh6.googleusercontent.com https://lh7-eu.googleusercontent.com https://lh7-qw.googleusercontent.com https://lh7-rt.googleusercontent.com https://lh7-us.googleusercontent.com https://play-lh.googleusercontent.com https://yt3.googleusercontent.com https://yt4.googleusercontent.com https://*.playables.usercontent.goog https://*.allownetworkplayables.usercontent.goog https://*.h5games.usercontent.goog https://donate.static.usercontent.goog https://www.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://*.2mdn.net https://*.googlevideo.com https://www.googletagmanager.com https://video.google.com https://youtube.googleapis.com https://inputtools.google.com https://translate.google.com https://translate.googleapis.com https://clients1.google.com https://accounts.google.com blob: https://www.google.ad https://www.google.ae https://www.google.al https://www.google.am https://www.google.as https://www.google.at https://www.google.az https://www.google.ba https://www.google.be https://www.google.bf https://www.google.bg https://www.google.bi https://www.google.bj https://www.google.bs https://www.google.bt https://www.google.by https://www.google.ca https://www.google.cd https://www.google.cf https://www.google.cg https://www.google.ch https://www.google.ci https://www.google.cl https://www.google.cm https://www.google.cn https://www.google.co.ao https://www.google.co.bw https://www.google.co.ck https://www.google.co.cr https://www.google.co.id https://www.google.co.il https://www.google.co.im https://www.google.co.in https://www.google.co.je https://www.google.co.jp https://www.google.co.ke https://www.google.co.kr https://www.google.co.ls https://www.google.co.ma https://www.google.co.mz https://www.google.co.nz https://www.google.co.th https://www.google.co.tz https://www.google.co.ug https://www.google.co.uk https://www.google.co.uz https://www.google.co.ve https://www.google.co.vi https://www.google.co.za https://www.google.co.zm https://www.google.co.zw https://www.google.com https://www.google.com.af https://www.google.com.ag https://www.google.com.ai https://www.google.com.ar https://www.google.com.au https://www.google.com.bd https://www.google.com.bh https://www.google.com.bn https://www.google.com.bo https://www.google.com.br https://www.google.com.bz https://www.google.com.cn https://www.google.com.co https://www.google.com.cu https://www.google.com.cy https://www.google.com.do https://www.google.com.ec https://www.google.com.eg https://www.google.com.et https://www.google.com.fj https://www.google.com.gh https://www.google.com.gi https://www.google.com.gt https://www.google.com.hk https://www.google.com.jm https://www.google.com.kh https://www.google.com.kw https://www.google.com.lb https://www.google.com.ly https://www.google.com.mm https://www.google.com.mt https://www.google.com.mx https://www.google.com.my https://www.google.com.na https://www.google.com.ng https://www.google.com.ni https://www.google.com.np https://www.google.com.om https://www.google.com.pa https://www.google.com.pe https://www.google.com.pg https://www.google.com.ph https://www.google.com.pk https://www.google.com.pr https://www.google.com.py https://www.google.com.qa https://www.google.com.sa https:/
+12-19 21:04:19.974  3393  3393 I chromium: ", source: https://m.youtube.com/s/player/32ecd6ef/player-plasma-es6-tcl-en_US.vflset/base.js (6558)
+12-19 21:04:22.165  3393  3393 I chromium: [INFO:CONSOLE(1902)] "[Report Only] Refused to load the image 'android-webview-video-poster:default_video_poster/-1982140607496386212' because it violates the following Content Security Policy directive: "img-src https://youtube.com https://*.youtube.com https://youtu.be https://www.youtubekids.com https://www.youtube-nocookie.com https://www.youtubeeducation.com https://*.ytimg.com https://*.ggpht.com https://gstatic.com https://*.gstatic.com https://lh3.google.com https://lh4.google.com https://lh5.google.com https://lh6.google.com https://lh7-eu.google.com https://lh7-qw.google.com https://lh7-rt.google.com https://lh7-us.google.com https://lh3.googleusercontent.com https://lh4.googleusercontent.com https://lh5.googleusercontent.com https://lh6.googleusercontent.com https://lh7-eu.googleusercontent.com https://lh7-qw.googleusercontent.com https://lh7-rt.googleusercontent.com https://lh7-us.googleusercontent.com https://play-lh.googleusercontent.com https://yt3.googleusercontent.com https://yt4.googleusercontent.com https://*.playables.usercontent.goog https://*.allownetworkplayables.usercontent.goog https://*.h5games.usercontent.goog https://donate.static.usercontent.goog https://www.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://*.2mdn.net https://*.googlevideo.com https://www.googletagmanager.com https://video.google.com https://youtube.googleapis.com https://inputtools.google.com https://translate.google.com https://translate.googleapis.com https://clients1.google.com https://accounts.google.com blob: https://www.google.ad https://www.google.ae https://www.google.al https://www.google.am https://www.google.as https://www.google.at https://www.google.az https://www.google.ba https://www.google.be https://www.google.bf https://www.google.bg https://www.google.bi https://www.google.bj https://www.google.bs https://www.google.bt https://www.google.by https://www.google.ca https://www.google.cd https://www.google.cf https://www.google.cg https://www.google.ch https://www.google.ci https://www.google.cl https://www.google.cm https://www.google.cn https://www.google.co.ao https://www.google.co.bw https://www.google.co.ck https://www.google.co.cr https://www.google.co.id https://www.google.co.il https://www.google.co.im https://www.google.co.in https://www.google.co.je https://www.google.co.jp https://www.google.co.ke https://www.google.co.kr https://www.google.co.ls https://www.google.co.ma https://www.google.co.mz https://www.google.co.nz https://www.google.co.th https://www.google.co.tz https://www.google.co.ug https://www.google.co.uk https://www.google.co.uz https://www.google.co.ve https://www.google.co.vi https://www.google.co.za https://www.google.co.zm https://www.google.co.zw https://www.google.com https://www.google.com.af https://www.google.com.ag https://www.google.com.ai https://www.google.com.ar https://www.google.com.au https://www.google.com.bd https://www.google.com.bh https://www.google.com.bn https://www.google.com.bo https://www.google.com.br https://www.google.com.bz https://www.google.com.cn https://www.google.com.co https://www.google.com.cu https://www.google.com.cy https://www.google.com.do https://www.google.com.ec https://www.google.com.eg https://www.google.com.et https://www.google.com.fj https://www.google.com.gh https://www.google.com.gi https://www.google.com.gt https://www.google.com.hk https://www.google.com.jm https://www.google.com.kh https://www.google.com.kw https://www.google.com.lb https://www.google.com.ly https://www.google.com.mm https://www.google.com.mt https://www.google.com.mx https://www.google.com.my https://www.google.com.na https://www.google.com.ng https://www.google.com.ni https://www.google.com.np https://www.google.com.om https://www.google.com.pa https://www.google.com.pe https://www.google.com.pg https://www.google.com.ph https://www.google.com.pk https://www.google.com.pr https://www.google.com.py https://www.google.com.qa https://www.google.com.sa https:/
+12-19 21:04:22.166  3393  3393 I chromium: ", source: https://m.youtube.com/s/_/ytmweb/_/js/k=ytmweb.c3_base.en_US.kWG-Rc2LsZw.2021.O/am=AAAAAAAAAwQACMD-AQ/d=1/excm=DlvF1d,II1oUe,LViMM,Nuilue,OvPPad,PzUdZb,Q7FC3c,Raq4cb,SFvGjc,T2DsNe,adyZP,bclWnc,c3_base,izjmP,pevtvc,q21kjb,root/rs=ABnK5FLFBb8KDa4pLnMl5bVrebAmI593Ow/m=root,c3_base,Raq4cb,PzUdZb,DlvF1d,II1oUe,adyZP,q21kjb,Q7FC3c,SFvGjc,pevtvc,OvPPad,izjmP,bclWnc,LViMM,T2DsNe,Nuilue (1902)
+12-19 21:04:22.168  3393  3393 I chromium: [INFO:CONSOLE(2379)] "Failed to execute 'requestFullscreen' on 'Element': API can only be initiated by a user gesture.", source: https://m.youtube.com/s/player/32ecd6ef/player-plasma-es6-tcl-en_US.vflset/base.js (2379)
+12-19 21:04:22.168  3393  3393 I chromium: [INFO:CONSOLE(0)] "The resource https://rr1---sn-q4fl6nd7.c.youtube.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)
+12-19 21:04:22.168  3393  3393 I chromium: [INFO:CONSOLE(0)] "The resource https://rr4---sn-q4flrne7.googlevideo.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)
+12-19 21:04:22.168  3393  3393 I chromium: [INFO:CONSOLE(0)] "The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source:  (0)
+12-19 21:04:46.703  5889  5889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:46.704  5889  5889 I AndroidRuntime: Using default boot image
+12-19 21:04:46.704  5889  5889 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:46.747  5889  5889 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:46.751  5889  5889 D AndroidRuntime: Shutting down VM
+12-19 21:04:50.411  5906  5906 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:50.412  5906  5906 I AndroidRuntime: Using default boot image
+12-19 21:04:50.412  5906  5906 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:50.452  5906  5906 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:50.461  5906  5906 D AndroidRuntime: Shutting down VM
+12-19 21:04:55.106  5928  5928 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:55.107  5928  5928 I AndroidRuntime: Using default boot image
+12-19 21:04:55.107  5928  5928 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:55.147  5928  5928 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:55.150  5928  5928 D AndroidRuntime: Shutting down VM
+12-19 21:04:55.599  5941  5941 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:55.600  5941  5941 I AndroidRuntime: Using default boot image
+12-19 21:04:55.610  5941  5941 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:55.650  5941  5941 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:55.652  5941  5941 D AndroidRuntime: Shutting down VM
+12-19 21:04:56.097  5954  5954 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:56.098  5954  5954 I AndroidRuntime: Using default boot image
+12-19 21:04:56.098  5954  5954 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:56.138  5954  5954 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:56.140  5954  5954 D AndroidRuntime: Shutting down VM
+12-19 21:04:58.913  5971  5971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:58.914  5971  5971 I AndroidRuntime: Using default boot image
+12-19 21:04:58.914  5971  5971 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:58.962  5971  5971 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:58.965  5971  5971 D AndroidRuntime: Shutting down VM
+12-19 21:04:59.410  5984  5984 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:59.413  5984  5984 I AndroidRuntime: Using default boot image
+12-19 21:04:59.413  5984  5984 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:59.452  5984  5984 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:59.455  5984  5984 D AndroidRuntime: Shutting down VM
+12-19 21:04:59.903  5997  5997 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:04:59.905  5997  5997 I AndroidRuntime: Using default boot image
+12-19 21:04:59.905  5997  5997 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:04:59.949  5997  5997 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:04:59.952  5997  5997 D AndroidRuntime: Shutting down VM
+12-19 21:05:00.405  6010  6010 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:05:00.406  6010  6010 I AndroidRuntime: Using default boot image
+12-19 21:05:00.406  6010  6010 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:05:00.453  6010  6010 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:05:00.457  6010  6010 D AndroidRuntime: Shutting down VM
+12-19 21:05:16.290  6094  6094 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:05:16.291  6094  6094 I AndroidRuntime: Using default boot image
+12-19 21:05:16.291  6094  6094 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:05:16.335  6094  6094 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:05:16.342  6094  6094 D AndroidRuntime: Shutting down VM
+12-19 21:05:16.804  6107  6107 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 21:05:16.805  6107  6107 I AndroidRuntime: Using default boot image
+12-19 21:05:16.815  6107  6107 I AndroidRuntime: Leaving lock profiling enabled
+12-19 21:05:16.859  6107  6107 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 21:05:16.865  6107  6107 D AndroidRuntime: Shutting down VM
