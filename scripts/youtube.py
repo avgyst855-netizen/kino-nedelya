@@ -2,6 +2,7 @@ import json, re, urllib.request, datetime, xml.etree.ElementTree as ET, sys
 CH = [
  ("вДудь","@vdud"),("Популярная политика","@popularpolitics"),("Максим Кац","@MaximKatz"),
  ("Редакция","@redakciya_channel"),("ТВ Дождь","@tvrain"),("Екатерина Шульман","@EkaterinaSchulmann"),
+ ("Илья Варламов","@varlamov"),("Ещёнепознер","@eshchenepozner"),
  ("Ходорковский LIVE","@khodorkovskylive"),("Признаки жизни","@priznaki_zhizni"),("Осторожно, новости","@ostorozhno_novosti"),
 ]
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36","Accept-Language":"ru,en;q=0.8"}
