@@ -1,67 +1,66 @@
-12-19 20:18:00.218  2055  2055 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~RViWM3r0IGrijEo190RMng==/kz.dima.kino-eOOtpoH01ZcSvkALVwWQtw== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
-12-19 20:18:02.332   495   537 I ActivityManager: Start proc 2736:com.google.android.webview:webview_service/u0a145 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
-12-19 20:18:02.470   436   510 V installd: DexInv: --- END '/data/app/~~RViWM3r0IGrijEo190RMng==/kz.dima.kino-eOOtpoH01ZcSvkALVwWQtw==/base.apk' (success) ---
-12-19 20:18:02.473   495   553 V BackupManagerService: [UserID:0] restoreAtInstall pkg=kz.dima.kino token=1 restoreSet=0
-12-19 20:18:02.697  1661  1661 I MediaProvider: Invalidating LocalCallingIdentity cache for package kz.dima.kino. Reason: package android.intent.action.PACKAGE_ADDED
-12-19 20:18:02.699  1846  1846 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) }
-12-19 20:18:02.704   712   712 D AvrcpMediaPlayerList: Name of package changed: kz.dima.kino
-12-19 20:18:02.716  1165  2257 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-19 20:18:02.719  1165  2257 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-19 20:18:02.886   495  2183 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=kz.dima.kino/.MainActivity} from uid 2000
-12-19 20:18:02.972   495   537 I ActivityManager: Start proc 2845:kz.dima.kino/u0a167 for pre-top-activity {kz.dima.kino/kz.dima.kino.MainActivity}
-12-19 20:18:03.011  2845  2845 W kz.dima.kino: Unexpected CPU variant for X86 using defaults: x86_64
-12-19 20:18:03.028  2845  2845 I kz.dima.kino: The ClassLoaderContext is a special shared library.
-12-19 20:18:03.150  2845  2845 I kz.dima.kino: The ClassLoaderContext is a special shared library.
-12-19 20:18:03.152  2845  2845 I kz.dima.kino: The ClassLoaderContext is a special shared library.
-12-19 20:18:03.277  2845  2845 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/kz.dima.kino/cache/WebView/Crashpad: No such file or directory (2)
-12-19 20:18:03.284   495   537 I ActivityManager: Start proc 2892:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {kz.dima.kino/org.chromium.content.app.SandboxedProcessService0:0}
-12-19 20:18:03.291  2845  2845 I TetheringManager: registerTetheringEventCallback:kz.dima.kino
-12-19 20:18:03.306  2845  2902 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
-12-19 20:18:03.578  1388  2575 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-19 20:18:03.579  1388  2569 I FontsPackageChangeOp: Package kz.dima.kino has no metadata
-12-19 20:18:03.836  1388  2575 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://aEEXaZbBDnbuBN4XqiCnwR4jfXJx4L7vkVqWh3WUgF-ZKablh5iPZW0LTPNddalnfk8JE8pZFbI8Ukvh7Yy7Ew==@kz.dima.kino/ was not found. Marking affiliation data as stale...
-12-19 20:18:05.887  1165  2182 I anhw    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-19 20:18:07.782   495  2188 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
-12-19 20:18:07.782   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-19 20:18:07.782   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
-12-19 20:18:07.782   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-19 20:18:07.783   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-19 20:18:07.783   495   536 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
-12-19 20:18:09.716  1388  1388 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 20:18:11.652   495   535 D ArtManagerInternalImpl: /data/misc/iorapd/kz.dima.kino/14/kz.dima.kino.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
-12-19 20:18:11.660   495   535 I ActivityTaskManager: Displayed kz.dima.kino/.MainActivity: +1s48ms
-12-19 20:18:13.697   437  2857 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/kz.dima.kino/14/kz.dima.kino.MainActivity/raw_traces/1797711493572459244.perfetto_trace.pb
-12-19 20:18:15.442  1388  1388 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 20:18:23.338   495   537 I ActivityManager: Start proc 4619:com.android.chrome/u0a128 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
-12-19 20:18:23.996  1388  1388 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
-12-19 20:18:34.932  5707  5707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:18:34.949  5707  5707 I AndroidRuntime: Using default boot image
-12-19 20:18:34.949  5707  5707 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:18:35.186  5707  5707 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:18:35.199  5707  5707 D AndroidRuntime: Shutting down VM
-12-19 20:18:38.560  5728  5728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:18:38.570  5728  5728 I AndroidRuntime: Using default boot image
-12-19 20:18:38.570  5728  5728 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:18:38.645  5728  5728 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:18:38.648  5728  5728 D AndroidRuntime: Shutting down VM
-12-19 20:18:47.598  5809  5809 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:18:47.599  5809  5809 I AndroidRuntime: Using default boot image
-12-19 20:18:47.600  5809  5809 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:18:47.663  5809  5809 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:18:47.666  5809  5809 D AndroidRuntime: Shutting down VM
-12-19 20:18:56.597  5854  5854 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:18:56.599  5854  5854 I AndroidRuntime: Using default boot image
-12-19 20:18:56.599  5854  5854 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:18:56.653  5854  5854 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:18:56.657  5854  5854 D AndroidRuntime: Shutting down VM
-12-19 20:19:00.395  5871  5871 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:19:00.397  5871  5871 I AndroidRuntime: Using default boot image
-12-19 20:19:00.397  5871  5871 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:19:00.450  5871  5871 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:19:00.456  5871  5871 D AndroidRuntime: Shutting down VM
-12-19 20:19:00.920  5924  5924 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-19 20:19:00.945  5924  5924 I AndroidRuntime: Using default boot image
-12-19 20:19:00.945  5924  5924 I AndroidRuntime: Leaving lock profiling enabled
-12-19 20:19:01.020  5924  5924 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-19 20:19:01.026  5924  5924 D AndroidRuntime: Shutting down VM
-12-19 20:19:01.028  5924  5981 I AndroidRuntime: NOTE: attach of thread 'Binder:5924_1' failed
+12-19 20:40:34.834  1741  1741 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 20:40:34.944  3021  3021 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~c-mJslM9WNYcBo6saeq8Mg==/kz.dima.kino-WiB7dqVFchhL_QlkTkam4g== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-19 20:40:36.274  1741  1741 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 20:40:36.544   430   519 V installd: DexInv: --- END '/data/app/~~c-mJslM9WNYcBo6saeq8Mg==/kz.dima.kino-WiB7dqVFchhL_QlkTkam4g==/base.apk' (success) ---
+12-19 20:40:36.551   499   558 V BackupManagerService: [UserID:0] restoreAtInstall pkg=kz.dima.kino token=1 restoreSet=0
+12-19 20:40:36.784  1458  1458 I MediaProvider: Invalidating LocalCallingIdentity cache for package kz.dima.kino. Reason: package android.intent.action.PACKAGE_ADDED
+12-19 20:40:36.788  1466  1466 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) }
+12-19 20:40:36.797   695   695 D AvrcpMediaPlayerList: Name of package changed: kz.dima.kino
+12-19 20:40:36.822  1150  2591 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-19 20:40:36.823  1150  2416 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-19 20:40:36.878  1741  3293 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-19 20:40:36.880  1741  3290 I FontsPackageChangeOp: Package kz.dima.kino has no metadata
+12-19 20:40:36.890  1741  3293 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://aEEXaZbBDnbuBN4XqiCnwR4jfXJx4L7vkVqWh3WUgF-ZKablh5iPZW0LTPNddalnfk8JE8pZFbI8Ukvh7Yy7Ew==@kz.dima.kino/ was not found. Marking affiliation data as stale...
+12-19 20:40:37.151   499  1858 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=kz.dima.kino/.MainActivity} from uid 2000
+12-19 20:40:37.318   499   542 I ActivityManager: Start proc 3361:kz.dima.kino/u0a167 for pre-top-activity {kz.dima.kino/kz.dima.kino.MainActivity}
+12-19 20:40:37.337  3361  3361 W kz.dima.kino: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 20:40:37.451  3361  3361 I kz.dima.kino: The ClassLoaderContext is a special shared library.
+12-19 20:40:37.502  3361  3361 I kz.dima.kino: The ClassLoaderContext is a special shared library.
+12-19 20:40:37.506  3361  3361 I kz.dima.kino: The ClassLoaderContext is a special shared library.
+12-19 20:40:37.625   499   542 I ActivityManager: Start proc 3401:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {kz.dima.kino/org.chromium.content.app.SandboxedProcessService0:0}
+12-19 20:40:37.660  3361  3361 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/kz.dima.kino/cache/WebView/Crashpad: No such file or directory (2)
+12-19 20:40:37.723  3361  3361 I TetheringManager: registerTetheringEventCallback:kz.dima.kino
+12-19 20:40:37.734  3361  3409 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
+12-19 20:40:39.463  3361  3376 I kz.dima.kino: Background young concurrent copying GC freed 31574(1721KB) AllocSpace objects, 6(184KB) LOS objects, 91% free, 2330KB/26MB, paused 22us total 126.838ms
+12-19 20:40:39.893   499   995 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-19 20:40:39.893   499   541 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-19 20:40:39.893   499   541 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-19 20:40:39.893   499   541 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-19 20:40:39.893   499   541 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-19 20:40:39.893   499   541 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.dima.kino flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-19 20:40:41.289  1150  2192 I anhw    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-19 20:40:45.250   499   540 D ArtManagerInternalImpl: /data/misc/iorapd/kz.dima.kino/16/kz.dima.kino.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-19 20:40:45.276   499   540 I ActivityTaskManager: Displayed kz.dima.kino/.MainActivity: +1s239ms
+12-19 20:40:48.827   431  3359 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/kz.dima.kino/16/kz.dima.kino.MainActivity/raw_traces/1797712848797848482.perfetto_trace.pb
+12-19 20:41:01.102   499   542 I ActivityManager: Start proc 4568:com.android.chrome/u0a131 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-19 20:41:01.942  1741  1741 I Checkin : [CheckinChimeraService] runCheckinOnNewThread
+12-19 20:41:09.610  5603  5603 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 20:41:09.622  5603  5603 I AndroidRuntime: Using default boot image
+12-19 20:41:09.622  5603  5603 I AndroidRuntime: Leaving lock profiling enabled
+12-19 20:41:10.073  5603  5603 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 20:41:10.119  5603  5603 D AndroidRuntime: Shutting down VM
+12-19 20:41:14.489  5693  5693 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 20:41:14.497  5693  5693 I AndroidRuntime: Using default boot image
+12-19 20:41:14.497  5693  5693 I AndroidRuntime: Leaving lock profiling enabled
+12-19 20:41:14.573  5693  5693 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 20:41:14.578  5693  5693 D AndroidRuntime: Shutting down VM
+12-19 20:41:23.587  5765  5765 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 20:41:23.589  5765  5765 I AndroidRuntime: Using default boot image
+12-19 20:41:23.589  5765  5765 I AndroidRuntime: Leaving lock profiling enabled
+12-19 20:41:23.803  5765  5765 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 20:41:24.143  5765  5765 D AndroidRuntime: Shutting down VM
+12-19 20:41:33.108  5805  5805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 20:41:33.110  5805  5805 I AndroidRuntime: Using default boot image
+12-19 20:41:33.110  5805  5805 I AndroidRuntime: Leaving lock profiling enabled
+12-19 20:41:33.172  5805  5805 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 20:41:33.176  5805  5805 D AndroidRuntime: Shutting down VM
+12-19 20:41:36.882  5822  5822 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 20:41:36.884  5822  5822 I AndroidRuntime: Using default boot image
+12-19 20:41:36.884  5822  5822 I AndroidRuntime: Leaving lock profiling enabled
+12-19 20:41:36.941  5822  5822 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 20:41:36.949  5822  5822 D AndroidRuntime: Shutting down VM
+12-19 20:41:37.407  5835  5835 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 20:41:37.409  5835  5835 I AndroidRuntime: Using default boot image
+12-19 20:41:37.409  5835  5835 I AndroidRuntime: Leaving lock profiling enabled
+12-19 20:41:37.482  5835  5835 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 20:41:37.486  5835  5835 D AndroidRuntime: Shutting down VM
