@@ -9,7 +9,7 @@ adb logcat -c
 adb shell am start -n kz.dima.kino/.MainActivity
 shot 01_start 30
 key 20; shot 02_down1 2
-key 20; shot 03_down2 2
+key 20; shot 03_down2 6
 key 22; key 22; shot 04_right2 2
 key 20; key 20; shot 05_down4 3
 key 19; shot 06_up 2
