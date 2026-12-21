@@ -1,8 +1,8 @@
-import json, re, urllib.request, datetime, xml.etree.ElementTree as ET, sys
+import json, re, urllib.request, urllib.parse, datetime, xml.etree.ElementTree as ET, sys
 CH = [
- ("вДудь","@vdud"),("Популярная политика","@popularpolitics"),("Максим Кац","@MaximKatz"),
+ ("вДудь","@vdud"),("Популярная политика","@popularpolitics"),("Максим Кац","@max_katz"),
  ("Редакция","@redakciya_channel"),("ТВ Дождь","@tvrain"),("Екатерина Шульман","@EkaterinaSchulmann"),
- ("Илья Варламов","@varlamov"),("Ещёнепознер","@eshchenepozner"),
+ ("Илья Варламов","@varlamov"),
  ("Ходорковский LIVE","@khodorkovskylive"),("Признаки жизни","@priznaki_zhizni"),("Осторожно, новости","@ostorozhno_novosti"),
  ("Живой гвоздь","@zhivoygvozd"),("Breakfast Show","@BreakfastShow"),("The Insider","@TheInsiderRu"),
  ("Навальный LIVE","@NavalnyLiveChannel"),("Медуза","@meduzaproject"),
@@ -23,10 +23,19 @@ now=datetime.datetime.now(datetime.timezone.utc)
 vids=[];log=[]
 for name,h in CH:
     try:
-        page=get("https://www.youtube.com/"+h)
-        m=re.search(r'"externalId":"(UC[\w-]{22})"',page) or re.search(r'channel/(UC[\w-]{22})',page)
-        if not m: log.append(name+": no id"); continue
-        x=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+m.group(1)))
+        cid=None
+        try:
+            page=get("https://www.youtube.com/"+h)
+            m=re.search(r'"externalId":"(UC[\w-]{22})"',page) or re.search(r'channel/(UC[\w-]{22})',page)
+            if m: cid=m.group(1)
+        except Exception: pass
+        if not cid:   # адрес не открылся — ищем канал по названию
+            q=urllib.parse.quote(name)
+            page=get("https://www.youtube.com/results?search_query="+q+"&sp=EgIQAg%253D%253D")
+            m=re.search(r'"channelId":"(UC[\w-]{22})"',page)
+            if m: cid=m.group(1); log.append(f"{name}: найден поиском {cid}")
+        if not cid: log.append(name+": no id"); continue
+        x=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+cid))
         n=0
         for e in x.findall("a:entry",ns):
             vid=e.find("yt:videoId",ns).text; title=e.find("a:title",ns).text
