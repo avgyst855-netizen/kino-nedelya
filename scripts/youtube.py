@@ -10,8 +10,14 @@ CH = [
 MAXDAYS=2      # только свежее: за последние 1–2 дня
 TOTAL=15       # сколько роликов в выдаче
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36","Accept-Language":"ru,en;q=0.8"}
+import time
 def get(u):
-    return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20).read().decode("utf-8","replace")
+    for i in range(4):   # лента YouTube иногда отвечает 404/500 — пробуем ещё раз
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20).read().decode("utf-8","replace")
+        except Exception:
+            if i==3: raise
+            time.sleep(3+4*i)
 ns={"a":"http://www.w3.org/2005/Atom","yt":"http://www.youtube.com/xml/schemas/2015","media":"http://search.yahoo.com/mrss/"}
 now=datetime.datetime.now(datetime.timezone.utc)
 vids=[];log=[]
