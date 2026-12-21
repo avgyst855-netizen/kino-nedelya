@@ -4,7 +4,11 @@ CH = [
  ("Редакция","@redakciya_channel"),("ТВ Дождь","@tvrain"),("Екатерина Шульман","@EkaterinaSchulmann"),
  ("Илья Варламов","@varlamov"),("Ещёнепознер","@eshchenepozner"),
  ("Ходорковский LIVE","@khodorkovskylive"),("Признаки жизни","@priznaki_zhizni"),("Осторожно, новости","@ostorozhno_novosti"),
+ ("Живой гвоздь","@zhivoygvozd"),("Breakfast Show","@BreakfastShow"),("The Insider","@TheInsiderRu"),
+ ("Навальный LIVE","@NavalnyLiveChannel"),("Медуза","@meduzaproject"),
 ]
+MAXDAYS=2      # только свежее: за последние 1–2 дня
+TOTAL=15       # сколько роликов в выдаче
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36","Accept-Language":"ru,en;q=0.8"}
 def get(u):
     return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20).read().decode("utf-8","replace")
@@ -24,19 +28,22 @@ for name,h in CH:
             st=e.find("media:group/media:community/media:statistics",ns)
             views=int(st.get("views")) if st is not None else 0
             age=(now-pub).total_seconds()/86400
-            if age>10: continue
+            if age>MAXDAYS: continue
             if "#shorts" in title.lower(): continue
-            vids.append({"id":vid,"t":title,"ch":name,"views":views,"pub":pub.strftime("%Y-%m-%d")}); n+=1
+            vids.append({"id":vid,"t":title,"ch":name,"views":views,"pub":pub.strftime("%Y-%m-%d"),"age":age}); n+=1
         log.append(f"{name}: {n}")
     except Exception as ex:
         log.append(f"{name}: ERR {ex}")
-vids.sort(key=lambda v:-v["views"])
-seen=set();out=[]
-per={}
-for v in vids:
-    if per.get(v["ch"],0)>=2: continue
-    per[v["ch"]]=per.get(v["ch"],0)+1; out.append(v)
-    if len(out)>=10: break
+# сначала самое свежее (за сутки), потом добираем за вторые сутки; внутри — по просмотрам
+vids.sort(key=lambda v:(v["age"]>1,-v["views"]))
+out=[];per={};used=set()
+for cap in (2,3,5):          # сначала не больше 2 роликов с канала, если не хватает — до 3, потом до 5
+    for v in vids:
+        if len(out)>=TOTAL: break
+        if v["id"] in used or per.get(v["ch"],0)>=cap: continue
+        per[v["ch"]]=per.get(v["ch"],0)+1; used.add(v["id"]); out.append(v)
+out.sort(key=lambda v:(v["age"]>1,-v["views"]))
+for v in out: v.pop("age",None)
 print("\n".join(log),file=sys.stderr)
 if out:
     json.dump({"date":now.strftime("%Y-%m-%d %H:%M"),"items":out},open("youtube.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)

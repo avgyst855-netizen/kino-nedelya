@@ -1,7 +1,8 @@
 name: youtube-top
 on:
   schedule:
-    - cron: '17 */4 * * *'
+    - cron: '41 1 * * *'    # утро: 06:41 по Алматы
+    - cron: '47 13 * * *'   # вечер: 18:47 по Алматы
   workflow_dispatch:
   push:
     paths: ['scripts/youtube.py', 'scripts/trailers.py', 'data.json', 'uk.json']
