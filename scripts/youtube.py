@@ -1,13 +1,17 @@
 import json, re, urllib.request, urllib.parse, datetime, xml.etree.ElementTree as ET, sys
 CH = [
- ("вДудь","@vdud"),("Популярная политика","@popularpolitics"),("Максим Кац","@max_katz"),
- ("Редакция","@redakciya_channel"),("ТВ Дождь","@tvrain"),("Екатерина Шульман","@EkaterinaSchulmann"),
- ("Илья Варламов","@varlamov"),
- ("Ходорковский LIVE","@khodorkovskylive"),("Признаки жизни","@priznaki_zhizni"),("Осторожно, новости","@ostorozhno_novosti"),
- ("Живой гвоздь","@zhivoygvozd"),("Breakfast Show","@BreakfastShow"),("The Insider","@TheInsiderRu"),
- ("Навальный LIVE","@NavalnyLiveChannel"),("Медуза","@meduzaproject"),
+ # научпоп
+ ("Kurzgesagt – In a Nutshell на русском","@KurzgesagtRU"),("Физика от Побединского","@pobedinsky"),
+ ("Thoisoi","@Thoisoi2"),("Topless","@toplessru"),("Научпок","@nauchpok"),("SciOne","@SciOne"),
+ ("Утопия Шоу","@UtopiaShow"),("Ещёнепознанное","@eshenepoznannoe"),
+ # кино
+ ("BadComedian","@TheBadComedian"),("Сыендук","@Siyenduk"),
+ # техника
+ ("Wylsacom","@Wylsacom"),("Droider","@DroiderRU"),
+ # путешествия и еда
+ ("Орёл и Решка","@OrelandReshka"),("Сталик Ханкишиев","@StalikKhankishiev"),
 ]
-MAXDAYS=2      # только свежее: за последние 1–2 дня
+MAXDAYS=7      # научпоп выходит реже новостей — берём ролики за неделю
 TOTAL=15       # сколько роликов в выдаче
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36","Accept-Language":"ru,en;q=0.8"}
 import time
@@ -49,15 +53,15 @@ for name,h in CH:
         log.append(f"{name}: {n}")
     except Exception as ex:
         log.append(f"{name}: ERR {ex}")
-# сначала самое свежее (за сутки), потом добираем за вторые сутки; внутри — по просмотрам
-vids.sort(key=lambda v:(v["age"]>1,-v["views"]))
+# сортировка: просмотры в пересчёте на день жизни ролика
+vids.sort(key=lambda v:-v["views"]/(v["age"]+1))
 out=[];per={};used=set()
 for cap in (2,3,5):          # сначала не больше 2 роликов с канала, если не хватает — до 3, потом до 5
     for v in vids:
         if len(out)>=TOTAL: break
         if v["id"] in used or per.get(v["ch"],0)>=cap: continue
         per[v["ch"]]=per.get(v["ch"],0)+1; used.add(v["id"]); out.append(v)
-out.sort(key=lambda v:(v["age"]>1,-v["views"]))
+out.sort(key=lambda v:-v["views"]/(v["age"]+1))
 for v in out: v.pop("age",None)
 print("\n".join(log),file=sys.stderr)
 if out:
