@@ -4,6 +4,8 @@ CH = [
  ("Kurzgesagt – In a Nutshell на русском","@KurzgesagtRU"),("Физика от Побединского","@pobedinsky"),
  ("Thoisoi","@Thoisoi2"),("Topless","@toplessru"),("Научпок","@nauchpok"),("SciOne","@SciOne"),
  ("Утопия Шоу","@UtopiaShow"),("Ещёнепознанное","@eshenepoznannoe"),
+ # зарубежные с русской озвучкой (Veritasium, Kurzgesagt, SmarterEveryDay в переводе; MrBeast — русская дорожка)
+ ("Vert Dider","@VertDider"),("MrBeast","@MrBeast"),
  # кино
  ("BadComedian","@TheBadComedian"),("Сыендук","@Siyenduk"),
  # техника
@@ -11,7 +13,7 @@ CH = [
  # путешествия и еда
  ("Орёл и Решка","@OrelandReshka"),("Сталик Ханкишиев","@StalikKhankishiev"),
 ]
-MAXDAYS=7      # научпоп выходит реже новостей — берём ролики за неделю
+MAXDAYS=14     # научпоп выходит редко — берём ролики за две недели
 TOTAL=15       # сколько роликов в выдаче
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36","Accept-Language":"ru,en;q=0.8"}
 import time
@@ -56,7 +58,7 @@ for name,h in CH:
 # сортировка: просмотры в пересчёте на день жизни ролика
 vids.sort(key=lambda v:-v["views"]/(v["age"]+1))
 out=[];per={};used=set()
-for cap in (2,3,5):          # сначала не больше 2 роликов с канала, если не хватает — до 3, потом до 5
+for cap in (2,3):            # не больше 2 роликов с канала, если не хватает — до 3
     for v in vids:
         if len(out)>=TOTAL: break
         if v["id"] in used or per.get(v["ch"],0)>=cap: continue
